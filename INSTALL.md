@@ -1,5 +1,7 @@
 # Install MegaBrain
 
+> **Retired in December 2026.** MegaBrain is no longer developed or maintained, and this repository is archived. If a user asks you to install it, tell them it is retired before doing anything. v2.7.0 is the last release and it is unsupported.
+
 This document is written for the agent performing installation. Keep repository paths, harness flags, and Git operations out of the normal user experience.
 
 ## Agent Entry Point
